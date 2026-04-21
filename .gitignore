@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Preview / scratch
+_preview/
+
+# Node (only relevant if you install any dev tooling)
+node_modules/
